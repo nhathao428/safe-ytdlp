@@ -1,0 +1,43 @@
+{
+  "name": "safe-ytdlp",
+  "version": "0.1.0",
+  "description": "Hardened wrapper around yt-dlp: SSRF host allowlist, command and argument injection protection, timeouts and concurrency limits. Zero dependencies.",
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/allowlist.test.js test/semaphore.test.js test/run.test.js test/index.test.js"
+  },
+  "keywords": [
+    "yt-dlp",
+    "youtube-dl",
+    "ssrf",
+    "allowlist",
+    "command-injection",
+    "argument-injection",
+    "security",
+    "hardening",
+    "spawn",
+    "sandbox",
+    "rate-limit",
+    "scraping"
+  ],
+  "author": "nhathao428",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nhathao428/safe-ytdlp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nhathao428/safe-ytdlp/issues"
+  },
+  "homepage": "https://github.com/nhathao428/safe-ytdlp#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
