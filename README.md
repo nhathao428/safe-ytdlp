@@ -1,5 +1,11 @@
 # safe-ytdlp
 
+[![CI](https://github.com/nhathao428/safe-ytdlp/actions/workflows/ci.yml/badge.svg)](https://github.com/nhathao428/safe-ytdlp/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/nhathao428/safe-ytdlp/actions/workflows/codeql.yml/badge.svg)](https://github.com/nhathao428/safe-ytdlp/actions/workflows/codeql.yml)
+[![Node](https://img.shields.io/badge/node-%3E%3D18-informational)](https://nodejs.org)
+[![License: MIT](https://img.shields.io/badge/license-MIT-informational)](LICENSE)
+[![Dependencies](https://img.shields.io/badge/dependencies-0-informational)](package.json)
+
 A hardened wrapper around [`yt-dlp`](https://github.com/yt-dlp/yt-dlp) for Node.js services that accept a URL from an untrusted client.
 
 Zero runtime dependencies. 115 tests, none of which touch the network or need `yt-dlp` installed.
@@ -143,6 +149,12 @@ npm test
 ```
 
 Tests use this Node binary as a `yt-dlp` stand-in, so the suite is hermetic — no network, no `yt-dlp` installation. CI runs Node 18, 20 and 22 on Linux and Windows.
+
+## Security
+
+Found a way past the allowlist or the injection guards? Please report it privately — see [SECURITY.md](SECURITY.md). Do not open a public issue for a vulnerability.
+
+Contributions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

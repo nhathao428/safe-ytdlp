@@ -1,0 +1,24 @@
+version: 2
+
+updates:
+  # This package ships with zero runtime dependencies, so the only thing to
+  # keep current is the Actions used by CI. A stale action is still a supply
+  # chain risk.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: 'ci'
+    labels:
+      - dependencies
+
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: 'deps'
+    labels:
+      - dependencies
+    open-pull-requests-limit: 5

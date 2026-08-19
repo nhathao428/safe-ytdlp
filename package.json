@@ -6,7 +6,9 @@
   "files": [
     "src",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md"
   ],
   "scripts": {
     "test": "node --test test/allowlist.test.js test/semaphore.test.js test/run.test.js test/index.test.js"
